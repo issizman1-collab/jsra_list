@@ -1,0 +1,82 @@
+#EXTM3U
+#EXTINF:-1 tvg-language="Albanian" group-title="Albanian",Vizion Plus (Albanian)
+https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
+#EXTINF:-1 tvg-language="Albanian" group-title="Albanian",RTSH 1 (Albanian)
+http://178.33.11.6:8696/live/rtsh1ott/playlist.m3u8
+#EXTINF:-1 tvg-language="Albanian" group-title="Albanian",News 24 (Albanian)
+http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8
+#EXTINF:-1 tvg-language="Albanian" group-title="Albanian",Report TV (Albanian)
+https://deb10stream.duckdns.org/hls/stream.m3u8
+#EXTINF:-1 tvg-language="Albanian" group-title="Albanian",A2 CNN (Albanian)
+https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
+#EXTINF:-1 tvg-language="Albanian" group-title="Albanian",Ora News (Albanian)
+https://live1.mediadesk.al/oranews.m3u8
+#EXTINF:-1 tvg-language="Albanian" group-title="Albanian",Syri (Albanian)
+https://stream.syritv.al/live/syritv/playlist.m3u8
+#EXTINF:-1 tvg-language="Albanian" group-title="Albanian",RTK 1 (Albanian)
+http://edge02.cdn.omxx.net/live/al/al/unit/rtk_1/index.m3u8
+#EXTINF:-1 tvg-language="Albanian" group-title="Albanian",RTV21 (Albanian)
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/tracks-v2a1/mono.m3u8
+#EXTINF:-1 tvg-language="Albanian" group-title="Albanian",Kohavision (Albanian)
+https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/tracks-v4a1/mono.m3u8
+#EXTINF:-1 tvg-language="Italian" group-title="Italian",Rai 1 (Italian)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-language="Italian" group-title="Italian",Canale 5 (Italian)
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-language="Italian" group-title="Italian",Rai 2 (Italian)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8
+#EXTINF:-1 tvg-language="Italian" group-title="Italian",Rai 3 (Italian)
+https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8
+#EXTINF:-1 tvg-language="Italian" group-title="Italian",Italia 1 (Italian)
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-language="Italian" group-title="Italian",Rete 4 (Italian)
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-language="Italian" group-title="Italian",La7 (Italian)
+https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
+#EXTINF:-1 tvg-language="Italian" group-title="Italian",TV8 (Italian)
+http://102.129.186.182:81/tv8/index.m3u8
+#EXTINF:-1 tvg-language="Italian" group-title="Italian",Nove (Italian)
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
+#EXTINF:-1 tvg-language="Italian" group-title="Italian",Rai News 24 (Italian)
+https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
+#EXTINF:-1 tvg-language="French" group-title="French",TF1 (French)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-language="French" group-title="French",France 2 (French)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-language="French" group-title="French",France 3 (French)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-language="French" group-title="French",M6 (French)
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-language="French" group-title="French",France 5 (French)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-language="French" group-title="French",BFM TV (French)
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-language="French" group-title="French",CNews (French)
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8
+#EXTINF:-1 tvg-language="French" group-title="French",TMC (French)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-language="French" group-title="French",Arte (French)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-language="French" group-title="French",LCI (French)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-language="Arabic" group-title="Arabic",MBC 1 (Arabic)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
+#EXTINF:-1 tvg-language="Arabic" group-title="Arabic",MBC Masr (Arabic)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
+#EXTINF:-1 tvg-language="Arabic" group-title="Arabic",Al Jazeera Arabic (Arabic)
+https://live-hls-v3-aja.getaj.net/AJA-V3/index.m3u8
+#EXTINF:-1 tvg-language="Arabic" group-title="Arabic",Al Arabiya (Arabic)
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+#EXTINF:-1 tvg-language="Arabic" group-title="Arabic",Al Hadath (Arabic)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
+#EXTINF:-1 tvg-language="Arabic" group-title="Arabic",MBC 2 (Arabic)
+http://185.9.2.18/chid_375/index.m3u8
+#EXTINF:-1 tvg-language="Arabic" group-title="Arabic",MBC Action (Arabic)
+http://185.9.2.18/chid_378/index.m3u8
+#EXTINF:-1 tvg-language="Arabic" group-title="Arabic",MBC 3 (Arabic)
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
+#EXTINF:-1 tvg-language="Arabic" group-title="Arabic",CBC (Arabic)
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
+#EXTINF:-1 tvg-language="Arabic" group-title="Arabic",DMC (Arabic)
+http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
